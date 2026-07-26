@@ -45,8 +45,6 @@ Thumbs.db
 *.sublime-project
 
 # Jupyter Notebooks
-.ipynb_checkpoints/
-*.ipynb
 
 # Testing
 .pytest_cache/
@@ -79,9 +77,7 @@ Thumbs.db
 .tmp/
 
 # Output Files (Generated)
-*.csv
 *.xlsx
-*.npy
 *.npz
 *.json
 
